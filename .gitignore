@@ -3,3 +3,9 @@ node_modules/
 temporary screenshots/
 .DS_Store
 Thumbs.db
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+.vercel/
